@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Music2, Instagram, Youtube, Linkedin } from "lucide-react";
 import SocialLink from "@/components/SocialLink";
-
+// here is another comment
 export default function Home() {
   const socialLinks = [
     {
