@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import "./globals.css";
-
+// here is one comment
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
