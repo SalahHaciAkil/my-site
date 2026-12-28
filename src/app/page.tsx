@@ -1,4 +1,7 @@
 import Image from "next/image";
+// Workaround: lucide has no TikTok icon, so Music2 stands in for it. Its other
+// brand icons are deprecated and removed in lucide-react v1. Replace all four
+// with local SVG components before upgrading to v1.
 import { Music2, Instagram, Youtube, Linkedin } from "lucide-react";
 import SocialLink from "@/components/SocialLink";
 
@@ -31,7 +34,7 @@ export default function Home() {
   ];
 
   return (
-    <div className="relative min-h-screen overflow-hidden bg-black">
+    <div className="relative min-h-screen overflow-hidden bg-background">
       {/* Ambient glow effect */}
       <div className="pointer-events-none absolute inset-0 glow-bg" />
 
@@ -40,7 +43,7 @@ export default function Home() {
           {/* Profile Section */}
           <div className="mb-8 flex flex-col items-center text-center">
             <div className="relative mb-4 inline-block">
-              <div className="h-28 w-28 rounded-full bg-linear-to-br from-orange-600 to-orange-600/50 p-1 shadow-glow">
+              <div className="h-28 w-28 rounded-full bg-linear-to-br from-primary to-primary/50 p-1 shadow-glow">
                 <Image
                   src="/profile.webp"
                   alt="Salah Haciakil"
@@ -53,8 +56,8 @@ export default function Home() {
             </div>
 
             <div className="space-y-2">
-              <h1 className="text-3xl font-bold text-white">Salah Haciakil</h1>
-              <p className="mx-auto max-w-xs text-base text-gray-400">
+              <h1 className="text-3xl font-bold text-foreground">Salah Haciakil</h1>
+              <p className="mx-auto max-w-xs text-base text-muted-foreground">
                 Creator • Developer • Dreamer
               </p>
             </div>
@@ -75,7 +78,7 @@ export default function Home() {
 
           {/* Footer */}
           <div className="pt-8 text-center">
-            <p className="text-sm text-gray-400">
+            <p className="text-sm text-muted-foreground">
               Let&apos;s connect <span className="inline-block">✨</span>
             </p>
           </div>
