@@ -42,3 +42,6 @@ next-env.d.ts
 
 # screenshots, videos and reports from npm run proof
 /proof/
+
+# checkouts the bots work in
+/.claude/worktrees/

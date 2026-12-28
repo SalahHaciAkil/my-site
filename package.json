@@ -8,8 +8,9 @@
     "start": "node scripts/start.mjs",
     "lint": "eslint --max-warnings 0",
     "typecheck": "next typegen && tsc --noEmit",
+    "test:hooks": "node --test .claude/hooks/guard.test.mjs",
     "proof": "playwright test",
-    "verify": "npm run lint && npm run typecheck && npm run build && npm run proof"
+    "verify": "npm run lint && npm run typecheck && npm run test:hooks && npm run build && npm run proof"
   },
   "dependencies": {
     "lucide-react": "^0.562.0",
