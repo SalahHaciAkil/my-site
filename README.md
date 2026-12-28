@@ -37,4 +37,14 @@ docker build -t salah-site .
 docker run --rm -p 3000:3000 salah-site
 ```
 
+## Work with the bots
+
+In Claude Code, start in this folder and type a goal:
+
+```text
+/factory Add a GitHub link to my page
+```
+
+Matcha plans, Dango builds and opens a pull request, and Wasabi runs the site and reports PASS or FAIL. You approve the plan, and you do every merge. After every few merges, ask `@agent-nori` to look for repeated mistakes. Each bot's instructions are in `.claude/agents/`.
+
 Working rules for coding agents are in [AGENTS.md](AGENTS.md).
