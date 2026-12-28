@@ -16,6 +16,7 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    "proof/**",
     // Third-party plugin code, not part of the site.
     ".claude/skills/pstack/**",
   ]),

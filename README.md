@@ -16,10 +16,19 @@ Open http://localhost:3000. The page lives in `src/app/page.tsx`.
 ## Check it
 
 ```bash
+npx playwright install chromium   # once per machine
 npm run verify
 ```
 
-This runs lint, type checks, a production build, and smoke tests against that build. CI runs it on every pull request.
+This runs lint, type checks, a production build, and real-browser checks against that build. CI runs it on every pull request.
+
+The browser checks save screenshots and videos in `proof/`. To look through them:
+
+```bash
+npx playwright show-report proof/report
+```
+
+In CI, download the `proof` file from the run's summary page.
 
 ## Ship it
 
