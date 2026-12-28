@@ -44,7 +44,7 @@ export default function Home() {
       {/* Ambient glow effect */}
       <div className="pointer-events-none absolute inset-0 glow-bg" />
 
-      <div className="relative z-10 flex min-h-screen items-center justify-center px-4 py-12">
+      <div className="relative z-10 flex min-h-screen items-center justify-center px-4 py-8">
         <main className="w-full max-w-md">
           {/* Profile Section */}
           <div className="mb-8 flex flex-col items-center text-center">
@@ -83,7 +83,7 @@ export default function Home() {
           </div>
 
           {/* Footer */}
-          <div className="pt-8 text-center">
+          <div className="text-center">
             <p className="text-sm text-muted-foreground">
               Let&apos;s connect <span className="inline-block">✨</span>
             </p>

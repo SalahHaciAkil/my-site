@@ -3,10 +3,10 @@
 :root {
   --background: #000000;
   --foreground: #ffffff;
-  --card: rgba(17, 24, 39, 0.4);
-  --border: rgba(31, 41, 55, 0.8);
-  --muted-foreground: rgba(156, 163, 175, 1);
-  --secondary: rgba(31, 41, 55, 0.8);
+  --card: #17110d;
+  --border: #786256;
+  --muted-foreground: #a8a29e;
+  --secondary: #2b211b;
   --primary: rgba(234, 88, 12, 1);
 }
 
@@ -19,6 +19,10 @@
   --color-secondary: var(--secondary);
   --color-primary: var(--primary);
   --font-sans: var(--font-geist-sans);
+  /* Theme shadows, not plain classes, so variants like hover:shadow-glow-card work. */
+  --shadow-glow: 0 0 40px rgba(234, 88, 12, 0.3), 0 0 80px rgba(234, 88, 12, 0.15);
+  /* The blur stays under the 12px gap between cards, so it never tints a neighbour. */
+  --shadow-glow-card: 0 0 9px rgba(234, 88, 12, 0.6);
 }
 
 body {
@@ -36,9 +40,4 @@ body {
     rgba(124, 45, 18, 0.03) 50%,
     transparent 100%
   );
-}
-
-/* Orange glow for the profile image and hovered links */
-.shadow-glow {
-  box-shadow: 0 0 40px rgba(234, 88, 12, 0.3), 0 0 80px rgba(234, 88, 12, 0.15);
 }
