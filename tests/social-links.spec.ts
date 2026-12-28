@@ -5,6 +5,7 @@ const links = [
   { name: "Instagram", url: "https://instagram.com/salah_haciakil" },
   { name: "YouTube", url: "https://youtube.com/@Salah_Haciakil" },
   { name: "LinkedIn", url: "https://linkedin.com/in/salahhaciakil" },
+  { name: "GitHub", url: "https://github.com/SalahHaciAkil" },
 ];
 
 test("social-list: every link on the page is a known, safe link", async ({ page }) => {

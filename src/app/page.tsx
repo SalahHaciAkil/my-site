@@ -1,8 +1,8 @@
 import Image from "next/image";
 // Workaround: lucide has no TikTok icon, so Music2 stands in for it. Its other
-// brand icons are deprecated and removed in lucide-react v1. Replace all four
+// brand icons are deprecated and removed in lucide-react v1. Replace all five
 // with local SVG components before upgrading to v1.
-import { Music2, Instagram, Youtube, Linkedin } from "lucide-react";
+import { Music2, Instagram, Youtube, Linkedin, Github } from "lucide-react";
 import SocialLink from "@/components/SocialLink";
 
 export default function Home() {
@@ -30,6 +30,12 @@ export default function Home() {
       username: "/in/salahhaciakil",
       icon: Linkedin,
       url: "https://linkedin.com/in/salahhaciakil",
+    },
+    {
+      name: "GitHub",
+      username: "@SalahHaciAkil",
+      icon: Github,
+      url: "https://github.com/SalahHaciAkil",
     },
   ];
 
